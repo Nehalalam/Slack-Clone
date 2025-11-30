@@ -1,0 +1,1 @@
+This is a simple Slack Clone UI created using HTML and CSS. It includes a left sidebar with channels, a chat header, a message area, and an input box. The project focuses on clean dashboard layout and UI design. This is a front-end only project without JavaScript.
